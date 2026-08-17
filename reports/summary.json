@@ -1,0 +1,29 @@
+{
+  "dataset": {
+    "rows": 20640,
+    "features": 9,
+    "missing_values": 207,
+    "duplicate_rows": 0,
+    "iqr_flagged_rows": 2456,
+    "iqr_flagged_share": 0.1189922480620155,
+    "outlier_decision": "retained"
+  },
+  "evaluation": {
+    "random_state": 42,
+    "test_rows": 4128,
+    "base_models_compared": 5,
+    "best_base_model": "Random Forest",
+    "best_base_rmse": 49040.0129543161,
+    "best_base_r2": 0.8164753973383276
+  },
+  "tuned_random_forest": {
+    "best_parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 2,
+      "n_estimators": 100
+    },
+    "rmse": 48988.31192667818,
+    "mae": 31587.741555318793,
+    "r2": 0.8168621594269678
+  }
+}
